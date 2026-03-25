@@ -1,0 +1,43 @@
+body {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    background-color: blueviolet;
+    color: #FFF;
+    font-weight: 900;
+    font-size: 30px;
+
+}
+
+h1 {
+    text-align: center;
+    
+
+}
+
+.dados0 {
+    display: flex;
+    justify-content: center;
+    margin: 30px 30px;
+    padding: 30px 30px;
+}
+
+.dados {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.espaco {
+    margin-right: 30px;
+}
+
+.um_oito {
+    color: #000;
+}
+
+.inputy {
+    font-size: 35px;
+    text-align: center;
+}
